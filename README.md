@@ -4,7 +4,7 @@ A Stream Deck profile for **Gray Zone Warfare**: one button per grenade, medical
 
 > Unofficial fan project by **Proliphic**. Not affiliated with or endorsed by MADFINGER Games.
 
-![Icon preview](images/preview.png)
+![Profile layout: main page, Medical folder and Stims folder](images/preview.png)
 
 ## Download
 
