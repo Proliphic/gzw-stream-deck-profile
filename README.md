@@ -39,7 +39,7 @@ Each button taps one key. Bind that key to the matching action in GZW. Action na
 | Flash | F6 | Flash / stun grenade |
 | Smoke | F7 | Smoke grenade |
 | Stop Bleeding | H | Hemostatic (stop bleeding) |
-| Flashlight (on/off toggle) | T | Flashlight |
+| Flashlight | T | Flashlight |
 | IR Illuminator | F8 | IR illuminator |
 | Laser | F9 | Laser |
 | IR Laser | F10 | IR laser |
@@ -60,7 +60,7 @@ Morphine, EPO, DT-0X, HPR-3-S, ORI-12 and Strychnine have icons but **no keys se
 
 ## Notes
 
-- **The flashlight toggle can get out of sync.** The Stream Deck can't see the game. If the ON/OFF icon shows the wrong state, press it once more.
+- **Lights and lasers are one-tap buttons.** Each press toggles that device in the game. The icons don't change, so they can never show the wrong state.
 - **G, H and T are normal game keys.** If they already do something else in your setup, re-record those buttons with free keys.
 - **The buttons only press keys.** There are no macros or game-file changes.
 
