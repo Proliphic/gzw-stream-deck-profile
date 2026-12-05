@@ -1,5 +1,7 @@
 # GZW Stream Deck Profile
 
+![GZW Stream Deck Profile: three Stream Decks showing the main page, Medical and Stims folders](images/banner.png)
+
 A Stream Deck profile for **Gray Zone Warfare**: one button per grenade, medical item, stim and light/laser, with colour-coded icons and folders.
 
 > Unofficial fan project by **Proliphic**. Not affiliated with or endorsed by MADFINGER Games.
