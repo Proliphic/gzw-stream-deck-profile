@@ -1,1 +1,69 @@
-# gzw-stream-deck-profile
+# GZW Stream Deck Profile
+
+A Stream Deck profile for **Gray Zone Warfare**: one button per grenade, medical item, stim and light/laser, with colour-coded icons and folders.
+
+> Unofficial fan project by **Proliphic**. Not affiliated with or endorsed by MADFINGER Games.
+
+![Icon preview](images/preview.png)
+
+## Download
+
+Get the latest `GZW-Stream-Deck-Profile-vX.X.X.zip` from the [Releases](../../releases) page. It contains:
+
+- `GZW - Proliphic.streamDeckProfile`: the profile
+- `Default profile button/`: an icon for a button that opens the GZW profile
+- `READ ME FIRST.txt`: setup steps
+
+**Requirements:** a 15-key Stream Deck and the Stream Deck app 7.6 or newer on Windows.
+
+## Setup
+
+1. **Import the profile.** Double-click `GZW - Proliphic.streamDeckProfile`, or use Stream Deck → gear icon → Profiles → Import.
+2. **Add the GZW button to your Default profile.** Switch to your Default profile, drag a **Switch Profile** action onto a free key, set it to *GZW - Proliphic*, then **Set from File** with `Profile - GZW (Text).png`.
+
+   <img src="images/gzw-button.png" width="72" alt="GZW profile button">
+
+3. **Point the Back button at your Default profile.** In the GZW profile, select the grey **Back** key on the main page and choose your own Default profile.
+4. **Auto-switch.** This works automatically if GZW is in Steam's default folder. If it's installed somewhere else, start GZW, then go to Stream Deck → gear icon → Profiles → *GZW - Proliphic* → **Application**, and pick Gray Zone Warfare.
+5. **Set your in-game keybinds** using the tables below. In GZW, open Esc → gear icon → **Controls**, click an action's bind slot, then press the matching Stream Deck button.
+
+## Keybinds
+
+Each button taps one key. Bind that key to the matching action in GZW. Action names in the game may be worded slightly differently.
+
+### Main page
+
+| Button | Key | Bind to this in GZW |
+| --- | --- | --- |
+| Frag | G | Frag grenade |
+| Flash | F6 | Flash / stun grenade |
+| Smoke | F7 | Smoke grenade |
+| Stop Bleeding | H | Hemostatic (stop bleeding) |
+| Flashlight (on/off toggle) | T | Flashlight |
+| IR Illuminator | F8 | IR illuminator |
+| Laser | F9 | Laser |
+| IR Laser | F10 | IR laser |
+
+### Medical folder
+
+| Button | Key | Bind to this in GZW |
+| --- | --- | --- |
+| Wounds | F1 | Bandage (treat wounds) |
+| Surgery | F2 | Surgery kit (organs) |
+| Splint | F4 | Splint (bones) |
+| Blood | F5 | Blood bag |
+| Pain Killers | F11 | Painkillers |
+
+### Stims folder
+
+Morphine, EPO, DT-0X, HPR-3-S, ORI-12 and Strychnine have icons but **no keys set**. To use them, give each its own unused key in the Stream Deck app (F3, F12 or Numpad 1–9), then bind the same key to that stim in GZW.
+
+## Notes
+
+- **The flashlight toggle can get out of sync.** The Stream Deck can't see the game. If the ON/OFF icon shows the wrong state, press it once more.
+- **G, H and T are normal game keys.** If they already do something else in your setup, re-record those buttons with free keys.
+- **The buttons only press keys.** There are no macros or game-file changes.
+
+## Support
+
+Discord: **proliphic1**. Bug reports and suggestions are welcome in [Issues](../../issues).
