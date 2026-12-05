@@ -13,6 +13,7 @@ A Stream Deck profile for **Gray Zone Warfare**: one button per grenade, medical
 - `GZW - Proliphic.streamDeckProfile`: the profile
 - `Default profile button/`: an icon for a button that opens the GZW profile
 - `READ ME FIRST.txt`: setup steps
+- `Keybind Guide.txt`: every button's key and the GZW action to bind it to
 
 **Requirements:** a 15-key Stream Deck and the Stream Deck app 7.6 or newer on Windows.
 
