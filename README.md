@@ -8,7 +8,7 @@ A Stream Deck profile for **Gray Zone Warfare**: one button per grenade, medical
 
 ## Download
 
-Get the latest `GZW-Stream-Deck-Profile-vX.X.X.zip` from the [Releases](../../releases) page. It contains:
+**[⬇ Download GZW-Stream-Deck-Profile-v1.0.0.zip](https://github.com/Proliphic/gzw-stream-deck-profile/raw/main/downloads/GZW-Stream-Deck-Profile-v1.0.0.zip)** (v1.0.0). It contains:
 
 - `GZW - Proliphic.streamDeckProfile`: the profile
 - `Default profile button/`: an icon for a button that opens the GZW profile
