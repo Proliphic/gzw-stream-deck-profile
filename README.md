@@ -1,16 +1,16 @@
 # GZW Stream Deck Profile
 
-![GZW Stream Deck Profile: three Stream Decks showing the main page, Medical and Stims folders](images/banner.png)
+![GZW Stream Deck Profile: four Stream Decks showing the main page, Medical, Stims and Emotes folders](images/banner-v2.png)
 
-A Stream Deck profile for **Gray Zone Warfare**: one button per grenade, medical item, stim and light/laser, with colour-coded icons and folders.
+A Stream Deck profile for **Gray Zone Warfare**: one button per grenade, medical item, stim, light/laser and emote, with colour-coded icons and folders.
 
 > Unofficial fan project by **Proliphic**. Not affiliated with or endorsed by MADFINGER Games.
 
-![Profile layout: main page, Medical folder and Stims folder](images/profile-layout.png)
+![Profile layout: main page, Medical, Stims and Emotes folders](images/profile-layout-v2.png)
 
 ## Download
 
-**[⬇ Download GZW-Stream-Deck-Profile-v1.0.1.zip](https://github.com/Proliphic/gzw-stream-deck-profile/releases/latest/download/GZW-Stream-Deck-Profile-v1.0.1.zip)** (v1.0.1), or see all versions on the [Releases](https://github.com/Proliphic/gzw-stream-deck-profile/releases) page. It contains:
+**[⬇ Download GZW-Stream-Deck-Profile-v1.0.2.zip](https://github.com/Proliphic/gzw-stream-deck-profile/releases/latest/download/GZW-Stream-Deck-Profile-v1.0.2.zip)** (v1.0.2), or see all versions on the [Releases](https://github.com/Proliphic/gzw-stream-deck-profile/releases) page. It contains:
 
 - `GZW - Proliphic.streamDeckProfile`: the profile
 - `Default profile button/`: an icon for a button that opens the GZW profile
@@ -61,11 +61,15 @@ Each button taps one key. Bind that key to the matching action in GZW. Action na
 
 Morphine, EPO, DT-0X, HPR-3-S, ORI-12 and Strychnine have icons but **no keys set**. To use them, give each its own unused key in the Stream Deck app (F3, F12 or Numpad 1–9), then bind the same key to that stim in GZW.
 
+### Emotes folder
+
+Hello, Come Here, Point, Thumbs Up, Thumbs Down and Sit have icons but **no keys set**. To use them, give each its own unused key in the Stream Deck app, then bind the same key to that emote in GZW.
+
 ## Notes
 
 - **Lights and lasers are one-tap buttons.** Each press toggles that device in the game. The icons don't change, so they can never show the wrong state.
 - **G, H and T are normal game keys.** If they already do something else in your setup, re-record those buttons with free keys.
-- **Folders return automatically.** Medical and Stims jump back to the main page 1 second after you use them. To change the time or turn it off, select the folder's **Back** key in the Stream Deck app and adjust **Auto Exit**.
+- **Folders return automatically.** Medical, Stims and Emotes jump back to the main page 1 second after you use them. To change the time or turn it off, select the folder's **Back** key in the Stream Deck app and adjust **Auto Exit**.
 - **The buttons only press keys.** There are no macros or game-file changes.
 
 ## Support
