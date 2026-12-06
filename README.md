@@ -65,6 +65,7 @@ Morphine, EPO, DT-0X, HPR-3-S, ORI-12 and Strychnine have icons but **no keys se
 
 - **Lights and lasers are one-tap buttons.** Each press toggles that device in the game. The icons don't change, so they can never show the wrong state.
 - **G, H and T are normal game keys.** If they already do something else in your setup, re-record those buttons with free keys.
+- **Folders return automatically.** Medical and Stims jump back to the main page 1 second after you use them. To change the time or turn it off, select the folder's **Back** key in the Stream Deck app and adjust **Auto Exit**.
 - **The buttons only press keys.** There are no macros or game-file changes.
 
 ## Support
