@@ -1,0 +1,19 @@
+# Changelog
+
+All notable changes to the GZW Stream Deck Profile. Downloads are on the [Releases](https://github.com/Proliphic/gzw-stream-deck-profile/releases) page.
+
+## v1.0.2 (2026-12-06)
+- New **Emotes** folder on the main page: Hello, Come Here, Point, Thumbs Up, Thumbs Down and Sit, with gold folder and back icons. Like Stims, the emote buttons have no keys set.
+- The Emotes folder returns to the main page automatically after 1 second, like Medical and Stims.
+- Keybind Guide and READ ME FIRST updated for Emotes.
+
+## v1.0.1 (2026-12-06)
+- Medical and Stims folders return to the main page automatically 1 second after you use them (Stream Deck Auto Exit). Adjustable on each folder's Back key.
+
+## v1.0.0 (2026-12-05)
+- First release.
+- Main page: Frag, Flash and Smoke grenades, Stop Bleeding, Flashlight, Laser, IR Illuminator and IR Laser, plus Medical and Stims folders.
+- Medical folder: Wounds, Surgery, Splint, Blood and Pain Killers.
+- Stims folder: Morphine, EPO, DT-0X, HPR-3-S, ORI-12 and Strychnine (no keys set).
+- Launcher icon for a GZW button on your Default profile, READ ME FIRST.txt and Keybind Guide.txt.
+- Auto-switches to the profile when GZW is running (default Steam install folder).
