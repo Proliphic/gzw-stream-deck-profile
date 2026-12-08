@@ -17,6 +17,8 @@ A Stream Deck profile for **Gray Zone Warfare**: one button per grenade, medical
 - `READ ME FIRST.txt`: setup steps
 - `Keybind Guide.txt`: every button's key and the GZW action to bind it to
 
+☕ **Free to download.** If it helped you out and you'd like to say thanks, you can [buy me a coffee on Ko-fi](https://ko-fi.com/proliphic). Tips help keep it updated and fund new tools.
+
 **Requirements:** a 15-key Stream Deck and the Stream Deck app 7.6 or newer on Windows.
 
 ## Setup
