@@ -73,9 +73,11 @@ Left to right in the same order as GZW's **Controls → STIMS** list, so you can
 | Morphine | Num 5 | Pain |
 | DT-0X | Num 6 | Toxicity |
 
+> **Important:** GZW also uses **Num 4 to Num 0** by default as second binds for the Quick Action Menu categories (Healing, Tactical, Grenades, Provisions, Stims, Gadgets, Emotes). In **Controls → QUICK ACTION MENU**, change each of those Num binds from **Press** to **Hold**. A quick press from the Stream Deck then uses the stim, and holding the key still opens the category.
+
 ### Emotes folder
 
-Hello, Come Here, Point, Thumbs Up, Thumbs Down and Sit have icons but **no keys set**. To use them, give each its own unused key in the Stream Deck app (F3, F12, Num 7–9 or Num 0 are free), then bind the same key to that emote in GZW.
+Hello, Come Here, Point, Thumbs Up, Thumbs Down and Sit have icons but **no keys set**. To use them, give each its own unused key in the Stream Deck app (F3, F12, or Num 7–9 / Num 0 once their category binds are set to Hold), then bind the same key to that emote in GZW.
 
 ## Stream overlay
 
