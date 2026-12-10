@@ -4,7 +4,7 @@ All notable changes to the GZW Stream Deck Profile. Downloads are on the [Releas
 
 ## v1.0.3 (2026-12-10)
 - New optional **Stream Overlay** in the download: shows your button presses on stream or in videos. Includes an OBS version (Input Overlay plugin) and a Streamlabs version (NohBoard), with one READ ME covering both.
-- Suggested stim keys F13–F18 so the stims light up on the overlay. READ ME FIRST and Keybind Guide updated.
+- **Stims now have keys:** Num 1–6, reordered to match GZW's Controls → STIMS list (Organs, Bones, Blood, Stamina, Pain, Toxicity) so you can bind them in order. READ ME FIRST and Keybind Guide updated.
 
 ## v1.0.2 (2026-12-06)
 - New **Emotes** folder on the main page: Hello, Come Here, Point, Thumbs Up, Thumbs Down and Sit, with gold folder and back icons. Like Stims, the emote buttons have no keys set.

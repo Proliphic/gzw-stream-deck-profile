@@ -62,11 +62,20 @@ Each button taps one key. Bind that key to the matching action in GZW. Action na
 
 ### Stims folder
 
-Morphine, EPO, DT-0X, HPR-3-S, ORI-12 and Strychnine have icons but **no keys set**. To use them, give each its own key in the Stream Deck app, then bind the same key to that stim in GZW by pressing the Stream Deck button when GZW asks for a key. Suggested keys, which also light up on the [stream overlay](#stream-overlay): EPO **F13**, HPR-3-S **F14**, Morphine **F15**, DT-0X **F16**, ORI-12 **F17**, Strychnine **F18**. Stream Deck can send these even though most keyboards don't have them. If GZW won't take them, use F3, F12 or Numpad 1–9 instead.
+Left to right in the same order as GZW's **Controls → STIMS** list, so you can bind them top to bottom:
+
+| Button | Key | GZW action |
+|---|---|---|
+| HPR-3-S | Num 1 | Organs |
+| ORI-12 | Num 2 | Bones |
+| EPO | Num 3 | Blood |
+| Strychnine | Num 4 | Stamina |
+| Morphine | Num 5 | Pain |
+| DT-0X | Num 6 | Toxicity |
 
 ### Emotes folder
 
-Hello, Come Here, Point, Thumbs Up, Thumbs Down and Sit have icons but **no keys set**. To use them, give each its own unused key in the Stream Deck app, then bind the same key to that emote in GZW.
+Hello, Come Here, Point, Thumbs Up, Thumbs Down and Sit have icons but **no keys set**. To use them, give each its own unused key in the Stream Deck app (F3, F12, Num 7–9 or Num 0 are free), then bind the same key to that emote in GZW.
 
 ## Stream overlay
 
