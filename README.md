@@ -10,12 +10,13 @@ A Stream Deck profile for **Gray Zone Warfare**: one button per grenade, medical
 
 ## Download
 
-**[⬇ Download GZW-Stream-Deck-Profile-v1.0.2.zip](https://github.com/Proliphic/gzw-stream-deck-profile/releases/latest/download/GZW-Stream-Deck-Profile-v1.0.2.zip)** (v1.0.2), or see all versions on the [Releases](https://github.com/Proliphic/gzw-stream-deck-profile/releases) page and what changed in the [Changelog](CHANGELOG.md). It contains:
+**[⬇ Download GZW-Stream-Deck-Profile-v1.0.3.zip](https://github.com/Proliphic/gzw-stream-deck-profile/releases/latest/download/GZW-Stream-Deck-Profile-v1.0.3.zip)** (v1.0.3), or see all versions on the [Releases](https://github.com/Proliphic/gzw-stream-deck-profile/releases) page and what changed in the [Changelog](CHANGELOG.md). It contains:
 
 - `GZW - Proliphic.streamDeckProfile`: the profile
 - `Default profile button/`: an icon for a button that opens the GZW profile
 - `READ ME FIRST.txt`: setup steps
 - `Keybind Guide.txt`: every button's key and the GZW action to bind it to
+- `Stream Overlay/`: optional on-screen display of your button presses for OBS and Streamlabs
 
 ☕ **Free to download.** If it helped you out and you'd like to say thanks, you can [buy me a coffee on Ko-fi](https://ko-fi.com/proliphic). Tips help keep it updated and fund new tools.
 
@@ -61,11 +62,22 @@ Each button taps one key. Bind that key to the matching action in GZW. Action na
 
 ### Stims folder
 
-Morphine, EPO, DT-0X, HPR-3-S, ORI-12 and Strychnine have icons but **no keys set**. To use them, give each its own unused key in the Stream Deck app (F3, F12 or Numpad 1–9), then bind the same key to that stim in GZW.
+Morphine, EPO, DT-0X, HPR-3-S, ORI-12 and Strychnine have icons but **no keys set**. To use them, give each its own key in the Stream Deck app, then bind the same key to that stim in GZW by pressing the Stream Deck button when GZW asks for a key. Suggested keys, which also light up on the [stream overlay](#stream-overlay): EPO **F13**, HPR-3-S **F14**, Morphine **F15**, DT-0X **F16**, ORI-12 **F17**, Strychnine **F18**. Stream Deck can send these even though most keyboards don't have them. If GZW won't take them, use F3, F12 or Numpad 1–9 instead.
 
 ### Emotes folder
 
 Hello, Come Here, Point, Thumbs Up, Thumbs Down and Sit have icons but **no keys set**. To use them, give each its own unused key in the Stream Deck app, then bind the same key to that emote in GZW.
+
+## Stream overlay
+
+For streamers and video makers: the download includes an optional overlay that lights up each button on screen as you press it, like the input displays in racing game videos.
+
+![Stream overlay: idle on the left, Frag, Wounds and Laser pressed on the right](images/stream-overlay-preview.png)
+
+- **OBS Studio:** uses the free [Input Overlay](https://github.com/univrsal/input-overlay/releases) plugin.
+- **Streamlabs Desktop:** uses the free [NohBoard](https://github.com/ThoNohT/NohBoard/releases/latest) app with a Window Capture and a Color Key filter.
+
+Setup for both is in `Stream Overlay/READ ME - Stream Overlay.txt`. The overlay reacts to key presses in Windows only and never touches the game. Folder buttons and emotes send no keys, so they aren't shown.
 
 ## Notes
 
