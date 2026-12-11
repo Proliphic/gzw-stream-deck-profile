@@ -1,6 +1,6 @@
 # GZW Stream Deck Profile
 
-![GZW Stream Deck Profile: four Stream Decks showing the main page, Medical, Stims and Emotes folders](images/banner-v2.png)
+![GZW Stream Deck Profile: four Stream Decks showing the main page, Medical, Stims and Emotes folders](images/banner-v3.png)
 
 A Stream Deck profile for **Gray Zone Warfare**: one button per grenade, medical item, stim, light/laser and emote, with colour-coded icons and folders.
 
