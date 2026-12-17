@@ -2,6 +2,11 @@
 
 All notable changes to the GZW Stream Deck Profile. Downloads are on the [Releases](https://github.com/Proliphic/gzw-stream-deck-profile/releases) page.
 
+## v1.0.4 (2026-12-16)
+- **3 new emotes:** Clap, Horns and Squat, in the same gold style. The Emotes folder now follows GZW's order: Hello, Come Here, Point, Thumbs Up, Thumbs Down, Clap, Horns, Sit, Squat.
+- **Emote keys set:** Hello Y, Clap Num ., Horns Num 0, Sit Num 7, Squat Num 8. Come Here, Point, Thumbs Up and Thumbs Down still need your own keys.
+- Layout image, READ ME FIRST and Keybind Guide updated.
+
 ## v1.0.3 (2026-12-10)
 - New optional **Stream Overlay** in the download: shows your button presses on stream or in videos. Includes an OBS version (Input Overlay plugin) and a Streamlabs version (NohBoard), with one READ ME covering both.
 - **Stims now have keys:** Num 1–6, reordered to match GZW's Controls → STIMS list (Organs, Bones, Blood, Stamina, Pain, Toxicity) so you can bind them in order. Set GZW's Num 4–Num 0 Quick Action Menu binds to **Hold** so they don't clash. READ ME FIRST and Keybind Guide updated.

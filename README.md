@@ -6,11 +6,11 @@ A Stream Deck profile for **Gray Zone Warfare**: one button per grenade, medical
 
 > Unofficial fan project by **Proliphic**. Not affiliated with or endorsed by MADFINGER Games.
 
-![Profile layout: main page, Medical, Stims and Emotes folders](images/profile-layout-v3.png)
+![Profile layout: main page, Medical, Stims and Emotes folders](images/profile-layout-v4.png)
 
 ## Download
 
-**[⬇ Download GZW-Stream-Deck-Profile-v1.0.3.zip](https://github.com/Proliphic/gzw-stream-deck-profile/releases/latest/download/GZW-Stream-Deck-Profile-v1.0.3.zip)** (v1.0.3), or see all versions on the [Releases](https://github.com/Proliphic/gzw-stream-deck-profile/releases) page and what changed in the [Changelog](CHANGELOG.md). It contains:
+**[⬇ Download GZW-Stream-Deck-Profile-v1.0.4.zip](https://github.com/Proliphic/gzw-stream-deck-profile/releases/latest/download/GZW-Stream-Deck-Profile-v1.0.4.zip)** (v1.0.4), or see all versions on the [Releases](https://github.com/Proliphic/gzw-stream-deck-profile/releases) page and what changed in the [Changelog](CHANGELOG.md). It contains:
 
 - `GZW - Proliphic.streamDeckProfile`: the profile
 - `Default profile button/`: an icon for a button that opens the GZW profile
@@ -77,7 +77,21 @@ Left to right in the same order as GZW's **Controls → STIMS** list, so you can
 
 ### Emotes folder
 
-Hello, Come Here, Point, Thumbs Up, Thumbs Down and Sit have icons but **no keys set**. To use them, give each its own unused key in the Stream Deck app (F3, F12, or Num 7–9 / Num 0 once their category binds are set to Hold), then bind the same key to that emote in GZW.
+In the same order as GZW's **Controls → EMOTES** list:
+
+| Button | Key |
+|---|---|
+| Hello | Y |
+| Come Here | not set |
+| Point | not set |
+| Thumbs Up | not set |
+| Thumbs Down | not set |
+| Clap | Num . |
+| Horns | Num 0 |
+| Sit | Num 7 |
+| Squat | Num 8 |
+
+For the four without keys, give each its own unused key in the Stream Deck app (F3 or F12 are free), then bind the same key to that emote in GZW. Num 7, Num 8 and Num 0 also open Quick Action Menu categories, so keep those category binds on **Hold**.
 
 ## Stream overlay
 
